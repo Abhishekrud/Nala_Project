@@ -1,0 +1,21 @@
+dbt_nala:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: BTOJIKL-WQB51192
+      user: abhishekrud
+      role: DP_DBT_DEV
+      password: Snowflakeabhi2121!
+      database: analytics_dev
+      schema: marts
+      warehouse: dp_dev_wh
+      threads: 8
+      query_tag: dev
+      retry_all: true
+      connect_retries: 10
+      connect_timeout: 30
+      client_session_keep_alive: False
+      authenticator: username_password_mfa
+      session_parameters:
+        ALLOW_CLIENT_MFA_CACHING: false

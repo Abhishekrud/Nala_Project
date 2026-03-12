@@ -1,0 +1,537 @@
+==================== 2026-03-12T13:40:17.021576Z | 4518c6fe-307c-43a4-a2e6-21749eafd49a ====================
+13:40:17.021687 [info ]: Starting dbt LSP server
+13:40:17.021750 [info ]: Connecting to LSP client on port 8000
+13:40:17.031194 [info ]: Successfully connected to LSP client
+13:40:17.031233 [info ]: Creating LSP service...
+13:40:17.172894 [info ]: Creating LSP server...
+13:40:17.172936 [info ]: Starting LSP server...
+13:40:17.264376 [info ]: Loading profiles.yml
+13:40:17.349031 [info ]: Started loading project
+13:40:17.350450 [info ]: Loading profiles.yml
+13:40:17.377330 [debug]:    Started loading packages
+13:40:17.395537 [debug]:     Loaded [  0.02s] packages
+13:40:17.397929 [info ]: Started parsing
+13:40:17.476454 [info ]: Finished loading project [  0.13s]
+13:40:17.479043 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+13:40:17.485539 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+13:40:17.503676 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.02s]
+13:40:17.505279 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+13:40:17.506583 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+13:40:17.507901 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+13:40:17.512888 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.01s]
+13:40:17.513284 [info ]: Finished parsing [  0.12s]
+13:40:17.514559 [info ]: Cached model count updated: 2 models (estimate)
+13:40:17.514591 [info ]: Cached model count updated: 2 models (accurate)
+13:40:17.514673 [info ]: Started scheduling
+13:40:17.514807 [info ]: Finished scheduling [  0.00s]
+13:40:17.514844 [info ]: Started scheduling
+13:40:17.514891 [info ]: Finished scheduling [  0.00s]
+13:40:17.516084 [info ]: Started deferring state
+13:40:17.516117 [info ]: Finished deferring state [  0.00s]
+13:40:17.882285 [info ]: Started building task graph
+13:40:17.882466 [info ]: Finished building task graph [  0.00s]
+13:40:17.882808 [info ]: Started rendering (2 nodes)
+13:40:17.882869 [info ]: Started model dbt.my_first_dbt_model
+13:40:17.882896 [debug]: Started rendering model dbt.my_first_dbt_model
+13:40:17.891168 [debug]: Compiled SQL for node model.dbt_slalom.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+13:40:17.891433 [debug]: Finished rendering [  0.01s] model dbt.my_first_dbt_model [success]
+13:40:17.891507 [info ]: Started analyzing (2 nodes)
+13:40:17.891539 [debug]: Started analyzing model dbt.my_first_dbt_model
+13:40:17.988925 [info ]:  Succeeded [  0.10s] model dbt.my_first_dbt_model (table)
+13:40:17.989001 [debug]: Finished analyzing [  0.10s] model dbt.my_first_dbt_model [success]
+13:40:17.989066 [info ]: Started model dbt.my_second_dbt_model
+13:40:17.989101 [debug]: Started rendering model dbt.my_second_dbt_model
+13:40:17.999206 [debug]: Compiled SQL for node model.dbt_slalom.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+13:40:17.999352 [debug]: Finished rendering [  0.01s] model dbt.my_second_dbt_model [success]
+13:40:17.999381 [info ]: Finished rendering [  0.12s] (2 nodes, 0 skipped, 0 errors)
+13:40:17.999419 [debug]: Started analyzing model dbt.my_second_dbt_model
+13:40:18.015303 [info ]:  Succeeded [  0.03s] model dbt.my_second_dbt_model (view)
+13:40:18.015361 [debug]: Finished analyzing [  0.02s] model dbt.my_second_dbt_model [success]
+13:40:18.015375 [info ]: Finished analyzing [  0.12s] (2 nodes, 0 skipped, 0 errors)
+13:40:18.020209 [info ]: Cached model count updated: 2 models (accurate)
+13:47:42.210083 [info ]: Loading profiles.yml
+13:47:42.306110 [info ]: Started loading project
+13:47:42.308429 [info ]: Loading profiles.yml
+13:47:42.337722 [info ]: Started loading project
+13:47:42.340451 [info ]: Loading profiles.yml
+13:47:42.340622 [info ]: Finished loading project [  0.03s]
+13:47:42.358064 [debug]:    Started loading packages
+13:47:42.364001 [debug]:     Loaded [  0.01s] packages
+13:47:42.365341 [info ]: Started parsing
+13:47:42.420746 [info ]: Finished loading project [  0.08s]
+13:47:42.422247 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+13:47:42.425229 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+13:47:42.432479 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+13:47:42.433552 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+13:47:42.434425 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+13:47:42.435229 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+13:47:42.437606 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+13:47:42.438092 [info ]: Finished parsing [  0.07s]
+13:47:42.438775 [info ]: Cached model count updated: 2 models (estimate)
+13:47:42.438794 [info ]: Cached model count updated: 2 models (accurate)
+13:47:42.438831 [info ]: Started scheduling
+13:47:42.438897 [info ]: Finished scheduling [  0.00s]
+13:47:42.438915 [info ]: Started scheduling
+13:47:42.438935 [info ]: Finished scheduling [  0.00s]
+13:47:42.440275 [info ]: Started deferring state
+13:47:42.440301 [info ]: Finished deferring state [  0.00s]
+13:47:42.649011 [info ]: Started building task graph
+13:47:42.649126 [info ]: Finished building task graph [  0.00s]
+13:47:42.649305 [info ]: Started rendering (2 nodes)
+13:47:42.649329 [info ]: Started model cuk_dev.my_first_dbt_model
+13:47:42.649347 [debug]: Started rendering model cuk_dev.my_first_dbt_model
+13:47:42.654045 [debug]: Compiled SQL for node model.dbt_slalom.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+13:47:42.654145 [info ]: Started analyzing (2 nodes)
+13:47:42.654157 [debug]: Started analyzing model cuk_dev.my_first_dbt_model
+13:47:42.654214 [debug]: Finished rendering [  0.00s] model cuk_dev.my_first_dbt_model [success]
+13:47:42.657393 [info ]:  Succeeded [  0.01s] model cuk_dev.my_first_dbt_model (table)
+13:47:42.657454 [debug]: Finished analyzing [  0.00s] model cuk_dev.my_first_dbt_model [success]
+13:47:42.657497 [info ]: Started model cuk_dev.my_second_dbt_model
+13:47:42.657527 [debug]: Started rendering model cuk_dev.my_second_dbt_model
+13:47:42.661320 [debug]: Compiled SQL for node model.dbt_slalom.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+13:47:42.661426 [debug]: Started analyzing model cuk_dev.my_second_dbt_model
+13:47:42.661430 [debug]: Finished rendering [  0.00s] model cuk_dev.my_second_dbt_model [success]
+13:47:42.661453 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+13:47:42.664943 [info ]:  Succeeded [  0.01s] model cuk_dev.my_second_dbt_model (view)
+13:47:42.664993 [debug]: Finished analyzing [  0.00s] model cuk_dev.my_second_dbt_model [success]
+13:47:42.665003 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+13:47:42.673392 [info ]: Cached model count updated: 2 models (accurate)
+13:47:42.838503 [info ]: Loading profiles.yml
+13:47:42.899239 [info ]: Started loading project
+13:47:42.901559 [info ]: Loading profiles.yml
+13:47:42.950348 [info ]: Started parsing
+13:47:43.010842 [info ]: Finished loading project [  0.11s]
+13:47:43.021846 [info ]: Finished parsing [  0.07s]
+13:47:43.027145 [info ]: Cached model count updated: 2 models (estimate)
+13:47:43.027198 [info ]: Cached model count updated: 2 models (accurate)
+13:47:43.027984 [info ]: Started scheduling
+13:47:43.032869 [info ]: Finished scheduling [  0.00s]
+13:47:43.034974 [debug]: Incremental compilation - 0 nodes selected: {}
+13:47:43.037839 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+13:47:43.038574 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+13:47:43.040973 [info ]: Started deferring state
+13:47:43.041037 [info ]: Finished deferring state [  0.00s]
+13:47:43.314637 [info ]: Started building task graph
+13:47:43.314695 [info ]: Finished building task graph [  0.00s]
+13:47:43.321209 [info ]: Cached model count updated: 2 models (accurate)
+15:17:16.015116 [info ]: Loading profiles.yml
+15:17:16.066674 [info ]: Started loading project
+15:17:16.067864 [info ]: Loading profiles.yml
+15:17:16.069519 [info ]: Finished loading project [  0.00s]
+15:17:16.420602 [info ]: Waiting for lease on 'target' directory
+15:17:16.646480 [info ]: Loading profiles.yml
+15:17:16.691089 [info ]: Started loading project
+15:17:16.693402 [info ]: Loading profiles.yml
+15:17:16.696206 [info ]: Finished loading project [  0.01s]
+15:17:17.054401 [info ]: Loading profiles.yml
+15:17:17.577261 [info ]: Loading profiles.yml
+15:19:21.918481 [info ]: Loading profiles.yml
+15:19:22.021785 [info ]: Started loading project
+15:19:22.022974 [info ]: Loading profiles.yml
+15:19:22.024118 [info ]: Finished loading project [  0.00s]
+15:19:22.327155 [info ]: Waiting for lease on 'target' directory
+15:19:22.558314 [info ]: Loading profiles.yml
+15:19:22.599100 [info ]: Started loading project
+15:19:22.601514 [info ]: Loading profiles.yml
+15:19:22.604610 [info ]: Finished loading project [  0.01s]
+15:19:22.970327 [info ]: Loading profiles.yml
+15:19:23.502755 [info ]: Loading profiles.yml
+15:19:30.382832 [info ]: Loading profiles.yml
+15:19:30.466324 [info ]: Started loading project
+15:19:30.468081 [info ]: Loading profiles.yml
+15:19:30.470401 [info ]: Finished loading project [  0.00s]
+15:19:30.815986 [info ]: Waiting for lease on 'target' directory
+15:19:30.931831 [info ]: Loading profiles.yml
+15:19:30.972986 [info ]: Started loading project
+15:19:30.975762 [info ]: Loading profiles.yml
+15:19:30.979209 [info ]: Finished loading project [  0.01s]
+15:19:31.364204 [info ]: Loading profiles.yml
+15:19:31.852154 [info ]: Loading profiles.yml
+15:19:46.162177 [info ]: Loading profiles.yml
+15:20:13.806369 [info ]: Loading profiles.yml
+15:20:13.896114 [info ]: Started loading project
+15:20:13.897709 [info ]: Loading profiles.yml
+15:20:13.898442 [info ]: Finished loading project [  0.00s]
+15:20:14.221302 [info ]: Waiting for lease on 'target' directory
+15:20:14.343980 [info ]: Loading profiles.yml
+15:20:14.393951 [info ]: Started loading project
+15:20:14.396149 [info ]: Loading profiles.yml
+15:20:14.397254 [info ]: Finished loading project [  0.00s]
+15:20:14.738415 [info ]: Loading profiles.yml
+15:20:15.247783 [info ]: Loading profiles.yml
+15:20:15.797446 [info ]: Loading profiles.yml
+15:20:19.289594 [info ]: Loading profiles.yml
+15:21:04.081950 [info ]: Loading profiles.yml
+15:21:04.150306 [info ]: Started loading project
+15:21:04.151449 [info ]: Loading profiles.yml
+15:21:04.152623 [info ]: Finished loading project [  0.00s]
+15:21:04.221892 [info ]: Waiting for lease on 'target' directory
+15:21:04.673392 [info ]: Loading profiles.yml
+15:21:04.721139 [info ]: Waiting for lease on 'target' directory
+15:21:05.287272 [info ]: Loading profiles.yml
+15:21:05.331535 [info ]: Waiting for lease on 'target' directory
+15:21:05.687260 [info ]: Loading profiles.yml
+15:21:05.887266 [info ]: Loading profiles.yml
+15:21:05.926704 [info ]: Started loading project
+15:21:05.928964 [info ]: Loading profiles.yml
+15:21:05.932079 [info ]: Finished loading project [  0.01s]
+15:21:06.225372 [info ]: Loading profiles.yml
+15:21:06.811396 [info ]: Loading profiles.yml
+15:22:06.703726 [info ]: Loading profiles.yml
+15:22:06.832857 [info ]: Started loading project
+15:22:06.833899 [info ]: Loading profiles.yml
+15:22:06.845548 [debug]:    Started loading packages
+15:22:06.852104 [debug]:     Loaded [  0.01s] packages
+15:22:06.853861 [info ]: Started parsing
+15:22:06.901247 [info ]: Finished loading project [  0.07s]
+15:22:06.902847 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+15:22:06.907575 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+15:22:06.918177 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+15:22:06.919940 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+15:22:06.921309 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+15:22:06.922550 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+15:22:06.926470 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+15:22:06.927495 [info ]: Finished parsing [  0.07s]
+15:22:06.928464 [info ]: Cached model count updated: 2 models (estimate)
+15:22:06.928497 [info ]: Cached model count updated: 2 models (accurate)
+15:22:06.928625 [info ]: Started scheduling
+15:22:06.928821 [info ]: Finished scheduling [  0.00s]
+15:22:06.928861 [info ]: Started scheduling
+15:22:06.928899 [info ]: Finished scheduling [  0.00s]
+15:22:06.930480 [info ]: Started deferring state
+15:22:06.930539 [info ]: Finished deferring state [  0.00s]
+15:22:07.124068 [info ]: Started building task graph
+15:22:07.124269 [info ]: Finished building task graph [  0.00s]
+15:22:07.124658 [info ]: Started rendering (2 nodes)
+15:22:07.124722 [info ]: Started model .my_first_dbt_model
+15:22:07.124759 [debug]: Started rendering model .my_first_dbt_model
+15:22:07.130098 [debug]: Compiled SQL for node model.dbt_nala.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+15:22:07.130426 [debug]: Finished rendering [  0.01s] model .my_first_dbt_model [success]
+15:22:07.130533 [info ]: Started analyzing (2 nodes)
+15:22:07.130553 [debug]: Started analyzing model .my_first_dbt_model
+15:22:07.137761 [info ]:  Succeeded [  0.01s] model .my_first_dbt_model (table)
+15:22:07.137804 [debug]: Finished analyzing [  0.01s] model .my_first_dbt_model [success]
+15:22:07.137831 [info ]: Started model .my_second_dbt_model
+15:22:07.137845 [debug]: Started rendering model .my_second_dbt_model
+15:22:07.142015 [debug]: Compiled SQL for node model.dbt_nala.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+15:22:07.142109 [debug]: Started analyzing model .my_second_dbt_model
+15:22:07.142110 [debug]: Finished rendering [  0.00s] model .my_second_dbt_model [success]
+15:22:07.142136 [info ]: Finished rendering [  0.02s] (2 nodes, 0 skipped, 0 errors)
+15:22:07.145048 [error]: dbt0101: mismatched input '.' expecting one of <EOF>, ';'
+  --> models\example\my_second_dbt_model.sql:5:6 (target\.lsp\compiled\models\example\my_second_dbt_model.sql:5:19)
+15:22:07.145097 [info ]:     Failed [  0.01s] model .my_second_dbt_model (view)
+15:22:07.153725 [info ]: Cached model count updated: 2 models (accurate)
+15:22:07.153799 [debug]: Finished analyzing [  0.01s] model .my_second_dbt_model [error]
+15:22:07.153824 [info ]: Finished analyzing [  0.02s] (2 nodes, 0 skipped, 1 errors)
+15:22:07.325651 [info ]: Loading profiles.yml
+15:22:07.369170 [info ]: Started loading project
+15:22:07.371501 [info ]: Loading profiles.yml
+15:22:07.397504 [info ]: Started parsing
+15:22:07.461407 [info ]: Finished loading project [  0.09s]
+15:22:07.468186 [info ]: Finished parsing [  0.07s]
+15:22:07.471956 [info ]: Cached model count updated: 2 models (estimate)
+15:22:07.472002 [info ]: Cached model count updated: 2 models (accurate)
+15:22:07.472078 [info ]: Started scheduling
+15:22:07.472202 [info ]: Finished scheduling [  0.00s]
+15:22:07.472246 [debug]: Incremental compilation - 0 nodes selected: {}
+15:22:07.472297 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+15:22:07.472319 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+15:22:07.473636 [info ]: Started deferring state
+15:22:07.473676 [info ]: Finished deferring state [  0.00s]
+15:22:07.834422 [info ]: Started building task graph
+15:22:07.834482 [info ]: Finished building task graph [  0.00s]
+15:22:07.840038 [info ]: Cached model count updated: 2 models (accurate)
+15:30:35.836790 [info ]: Loading profiles.yml
+15:30:35.888595 [info ]: Started loading project
+15:30:35.889806 [info ]: Loading profiles.yml
+15:30:35.896946 [info ]: Started loading project
+15:30:35.897852 [info ]: Loading profiles.yml
+15:30:35.898002 [info ]: Finished loading project [  0.01s]
+15:30:35.911105 [debug]:    Started loading packages
+15:30:35.916643 [debug]:     Loaded [  0.01s] packages
+15:30:35.917737 [info ]: Started parsing
+15:30:35.962543 [info ]: Finished loading project [  0.07s]
+15:30:35.963677 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+15:30:35.967603 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+15:30:35.977855 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+15:30:35.979646 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+15:30:35.981282 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+15:30:35.982426 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+15:30:35.986195 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+15:30:35.986871 [info ]: Finished parsing [  0.07s]
+15:30:35.987625 [info ]: Cached model count updated: 2 models (estimate)
+15:30:35.987645 [info ]: Cached model count updated: 2 models (accurate)
+15:30:35.987683 [info ]: Started scheduling
+15:30:35.987767 [info ]: Finished scheduling [  0.00s]
+15:30:35.987784 [info ]: Started scheduling
+15:30:35.987806 [info ]: Finished scheduling [  0.00s]
+15:30:35.989190 [info ]: Started deferring state
+15:30:35.989213 [info ]: Finished deferring state [  0.00s]
+15:30:36.188345 [info ]: Started building task graph
+15:30:36.188457 [info ]: Finished building task graph [  0.00s]
+15:30:36.188693 [info ]: Started rendering (2 nodes)
+15:30:36.188719 [info ]: Started model marts.my_first_dbt_model
+15:30:36.188734 [debug]: Started rendering model marts.my_first_dbt_model
+15:30:36.192745 [debug]: Compiled SQL for node model.dbt_nala.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+15:30:36.192886 [debug]: Finished rendering [  0.00s] model marts.my_first_dbt_model [success]
+15:30:36.192944 [info ]: Started analyzing (2 nodes)
+15:30:36.193017 [debug]: Started analyzing model marts.my_first_dbt_model
+15:30:36.196806 [info ]:  Succeeded [  0.01s] model marts.my_first_dbt_model (table)
+15:30:36.196860 [debug]: Finished analyzing [  0.00s] model marts.my_first_dbt_model [success]
+15:30:36.196900 [info ]: Started model marts.my_second_dbt_model
+15:30:36.196920 [debug]: Started rendering model marts.my_second_dbt_model
+15:30:36.200906 [debug]: Compiled SQL for node model.dbt_nala.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+15:30:36.201046 [debug]: Started analyzing model marts.my_second_dbt_model
+15:30:36.201038 [debug]: Finished rendering [  0.00s] model marts.my_second_dbt_model [success]
+15:30:36.201129 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:30:36.207198 [info ]:  Succeeded [  0.01s] model marts.my_second_dbt_model (view)
+15:30:36.207247 [debug]: Finished analyzing [  0.01s] model marts.my_second_dbt_model [success]
+15:30:36.207260 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:30:36.215958 [info ]: Cached model count updated: 2 models (accurate)
+15:30:36.798554 [info ]: Loading profiles.yml
+15:30:36.840304 [info ]: Started loading project
+15:30:36.842400 [info ]: Loading profiles.yml
+15:30:36.861682 [info ]: Started parsing
+15:30:36.899425 [info ]: Finished loading project [  0.06s]
+15:30:36.905294 [info ]: Finished parsing [  0.04s]
+15:30:36.908885 [info ]: Cached model count updated: 2 models (estimate)
+15:30:36.908927 [info ]: Cached model count updated: 2 models (accurate)
+15:30:36.908995 [info ]: Started scheduling
+15:30:36.909076 [info ]: Finished scheduling [  0.00s]
+15:30:36.909101 [debug]: Incremental compilation - 0 nodes selected: {}
+15:30:36.909129 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+15:30:36.909145 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+15:30:36.910302 [info ]: Started deferring state
+15:30:36.910355 [info ]: Finished deferring state [  0.00s]
+15:30:37.106405 [info ]: Started building task graph
+15:30:37.106450 [info ]: Finished building task graph [  0.00s]
+15:30:37.111550 [info ]: Cached model count updated: 2 models (accurate)
+15:40:08.311411 [info ]: Loading profiles.yml
+15:40:08.414787 [info ]: Started loading project
+15:40:08.416062 [info ]: Loading profiles.yml
+15:40:08.428003 [info ]: Started loading project
+15:40:08.428909 [info ]: Loading profiles.yml
+15:40:08.428954 [info ]: Finished loading project [  0.01s]
+15:40:08.442390 [debug]:    Started loading packages
+15:40:08.450306 [debug]:     Loaded [  0.01s] packages
+15:40:08.451748 [info ]: Started parsing
+15:40:08.505918 [info ]: Finished loading project [  0.08s]
+15:40:08.506998 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+15:40:08.514186 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+15:40:08.523014 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+15:40:08.524426 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+15:40:08.525811 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+15:40:08.526770 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+15:40:08.530384 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+15:40:08.531200 [info ]: Finished parsing [  0.08s]
+15:40:08.532210 [info ]: Cached model count updated: 2 models (estimate)
+15:40:08.532242 [info ]: Cached model count updated: 2 models (accurate)
+15:40:08.532299 [info ]: Started scheduling
+15:40:08.532415 [info ]: Finished scheduling [  0.00s]
+15:40:08.532440 [info ]: Started scheduling
+15:40:08.532474 [info ]: Finished scheduling [  0.00s]
+15:40:08.534962 [info ]: Started deferring state
+15:40:08.535003 [info ]: Finished deferring state [  0.00s]
+15:40:08.730411 [info ]: Started building task graph
+15:40:08.730530 [info ]: Finished building task graph [  0.00s]
+15:40:08.730730 [info ]: Started rendering (2 nodes)
+15:40:08.730758 [info ]: Started model marts.my_first_dbt_model
+15:40:08.730775 [debug]: Started rendering model marts.my_first_dbt_model
+15:40:08.734630 [debug]: Compiled SQL for node model.dbt_nala.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+15:40:08.734738 [info ]: Started analyzing (2 nodes)
+15:40:08.734736 [debug]: Finished rendering [  0.00s] model marts.my_first_dbt_model [success]
+15:40:08.734753 [debug]: Started analyzing model marts.my_first_dbt_model
+15:40:08.737547 [info ]:  Succeeded [  0.01s] model marts.my_first_dbt_model (table)
+15:40:08.737594 [debug]: Finished analyzing [  0.00s] model marts.my_first_dbt_model [success]
+15:40:08.737626 [info ]: Started model marts.my_second_dbt_model
+15:40:08.737640 [debug]: Started rendering model marts.my_second_dbt_model
+15:40:08.741921 [debug]: Compiled SQL for node model.dbt_nala.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+15:40:08.742026 [debug]: Started analyzing model marts.my_second_dbt_model
+15:40:08.742025 [debug]: Finished rendering [  0.00s] model marts.my_second_dbt_model [success]
+15:40:08.742051 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:40:08.745024 [info ]:  Succeeded [  0.01s] model marts.my_second_dbt_model (view)
+15:40:08.745070 [debug]: Finished analyzing [  0.00s] model marts.my_second_dbt_model [success]
+15:40:08.745084 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:40:08.752048 [info ]: Cached model count updated: 2 models (accurate)
+15:40:09.250784 [info ]: Loading profiles.yml
+15:40:09.305884 [info ]: Cached model count updated: 2 models (accurate)
+15:40:09.315215 [info ]: Waiting for lease on 'target' directory
+15:40:09.846819 [info ]: Loading profiles.yml
+15:40:09.892890 [info ]: Cached model count updated: 2 models (accurate)
+15:40:09.899269 [info ]: Waiting for lease on 'target' directory
+15:40:10.479286 [info ]: Started loading project
+15:40:10.481125 [info ]: Loading profiles.yml
+15:40:10.499001 [info ]: Started loading project
+15:40:10.500786 [info ]: Loading profiles.yml
+15:40:10.500867 [info ]: Finished loading project [  0.02s]
+15:40:10.526410 [debug]:    Started loading packages
+15:40:10.534361 [debug]:     Loaded [  0.01s] packages
+15:40:10.535465 [info ]: Started parsing
+15:40:10.574248 [info ]: Finished loading project [  0.08s]
+15:40:10.575173 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+15:40:10.578466 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+15:40:10.586254 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+15:40:10.587952 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+15:40:10.589369 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+15:40:10.590384 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+15:40:10.592996 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+15:40:10.593385 [info ]: Finished parsing [  0.06s]
+15:40:10.594178 [info ]: Cached model count updated: 2 models (estimate)
+15:40:10.594197 [info ]: Cached model count updated: 2 models (accurate)
+15:40:10.594232 [info ]: Started scheduling
+15:40:10.594291 [info ]: Finished scheduling [  0.00s]
+15:40:10.594308 [info ]: Started scheduling
+15:40:10.594329 [info ]: Finished scheduling [  0.00s]
+15:40:10.595075 [info ]: Started deferring state
+15:40:10.595095 [info ]: Finished deferring state [  0.00s]
+15:40:10.751400 [info ]: Started building task graph
+15:40:10.751508 [info ]: Finished building task graph [  0.00s]
+15:40:10.751676 [info ]: Started rendering (2 nodes)
+15:40:10.751698 [info ]: Started model marts.my_first_dbt_model
+15:40:10.751712 [debug]: Started rendering model marts.my_first_dbt_model
+15:40:10.756270 [debug]: Compiled SQL for node model.dbt_nala.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+15:40:10.756391 [info ]: Started analyzing (2 nodes)
+15:40:10.756393 [debug]: Finished rendering [  0.00s] model marts.my_first_dbt_model [success]
+15:40:10.756409 [debug]: Started analyzing model marts.my_first_dbt_model
+15:40:10.758701 [info ]:  Succeeded [  0.01s] model marts.my_first_dbt_model (table)
+15:40:10.758735 [debug]: Finished analyzing [  0.00s] model marts.my_first_dbt_model [success]
+15:40:10.758760 [info ]: Started model marts.my_second_dbt_model
+15:40:10.758777 [debug]: Started rendering model marts.my_second_dbt_model
+15:40:10.762957 [debug]: Compiled SQL for node model.dbt_nala.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+15:40:10.763041 [debug]: Started analyzing model marts.my_second_dbt_model
+15:40:10.763052 [debug]: Finished rendering [  0.00s] model marts.my_second_dbt_model [success]
+15:40:10.763072 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:40:10.765497 [info ]:  Succeeded [  0.01s] model marts.my_second_dbt_model (view)
+15:40:10.765532 [debug]: Finished analyzing [  0.00s] model marts.my_second_dbt_model [success]
+15:40:10.765541 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:40:10.772490 [info ]: Cached model count updated: 2 models (accurate)
+15:46:03.989781 [info ]: Loading profiles.yml
+15:46:04.055117 [info ]: Started loading project
+15:46:04.056012 [info ]: Loading profiles.yml
+15:46:04.064136 [info ]: Started loading project
+15:46:04.065082 [info ]: Loading profiles.yml
+15:46:04.065147 [info ]: Finished loading project [  0.01s]
+15:46:04.078048 [debug]:    Started loading packages
+15:46:04.085632 [debug]:     Loaded [  0.01s] packages
+15:46:04.087369 [info ]: Started parsing
+15:46:04.135107 [info ]: Finished loading project [  0.07s]
+15:46:04.136101 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+15:46:04.139901 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+15:46:04.150340 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+15:46:04.151800 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+15:46:04.153029 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+15:46:04.154160 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+15:46:04.156907 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+15:46:04.157665 [info ]: Finished parsing [  0.07s]
+15:46:04.158636 [info ]: Cached model count updated: 2 models (estimate)
+15:46:04.158663 [info ]: Cached model count updated: 2 models (accurate)
+15:46:04.158719 [info ]: Started scheduling
+15:46:04.158824 [info ]: Finished scheduling [  0.00s]
+15:46:04.158850 [info ]: Started scheduling
+15:46:04.158894 [info ]: Finished scheduling [  0.00s]
+15:46:04.160090 [info ]: Started deferring state
+15:46:04.160120 [info ]: Finished deferring state [  0.00s]
+15:46:04.378415 [info ]: Started building task graph
+15:46:04.378579 [info ]: Finished building task graph [  0.00s]
+15:46:04.378843 [info ]: Started rendering (2 nodes)
+15:46:04.378884 [info ]: Started model marts.my_first_dbt_model
+15:46:04.378910 [debug]: Started rendering model marts.my_first_dbt_model
+15:46:04.383864 [debug]: Compiled SQL for node model.dbt_nala.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+15:46:04.384114 [info ]: Started analyzing (2 nodes)
+15:46:04.384181 [debug]: Finished rendering [  0.01s] model marts.my_first_dbt_model [success]
+15:46:04.384260 [debug]: Started analyzing model marts.my_first_dbt_model
+15:46:04.388648 [info ]:  Succeeded [  0.01s] model marts.my_first_dbt_model (table)
+15:46:04.388797 [debug]: Finished analyzing [  0.00s] model marts.my_first_dbt_model [success]
+15:46:04.388888 [info ]: Started model marts.my_second_dbt_model
+15:46:04.388919 [debug]: Started rendering model marts.my_second_dbt_model
+15:46:04.393918 [debug]: Compiled SQL for node model.dbt_nala.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+15:46:04.394047 [debug]: Started analyzing model marts.my_second_dbt_model
+15:46:04.394087 [debug]: Finished rendering [  0.01s] model marts.my_second_dbt_model [success]
+15:46:04.394115 [info ]: Finished rendering [  0.02s] (2 nodes, 0 skipped, 0 errors)
+15:46:04.397474 [info ]:  Succeeded [  0.01s] model marts.my_second_dbt_model (view)
+15:46:04.397529 [debug]: Finished analyzing [  0.00s] model marts.my_second_dbt_model [success]
+15:46:04.397542 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:46:04.406264 [info ]: Cached model count updated: 2 models (accurate)
+15:46:04.549632 [info ]: Loading profiles.yml
+15:46:04.581418 [info ]: Started loading project
+15:46:04.583070 [info ]: Loading profiles.yml
+15:46:04.592965 [info ]: Started parsing
+15:46:04.621325 [info ]: Finished loading project [  0.04s]
+15:46:04.625007 [info ]: Finished parsing [  0.03s]
+15:46:04.626950 [info ]: Cached model count updated: 2 models (estimate)
+15:46:04.626974 [info ]: Cached model count updated: 2 models (accurate)
+15:46:04.627009 [info ]: Started scheduling
+15:46:04.627051 [info ]: Finished scheduling [  0.00s]
+15:46:04.627063 [debug]: Incremental compilation - 0 nodes selected: {}
+15:46:04.627079 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+15:46:04.627088 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+15:46:04.627634 [info ]: Started deferring state
+15:46:04.627655 [info ]: Finished deferring state [  0.00s]
+15:46:04.919292 [info ]: Started building task graph
+15:46:04.919469 [info ]: Finished building task graph [  0.00s]
+15:46:04.935021 [info ]: Cached model count updated: 2 models (accurate)
+15:48:15.823775 [info ]: Loading profiles.yml
+15:48:15.903079 [info ]: Started loading project
+15:48:15.904068 [info ]: Loading profiles.yml
+15:48:15.916590 [info ]: Started loading project
+15:48:15.917981 [info ]: Loading profiles.yml
+15:48:15.918026 [info ]: Finished loading project [  0.01s]
+15:48:15.930879 [debug]:    Started loading packages
+15:48:15.939210 [debug]:     Loaded [  0.01s] packages
+15:48:15.940435 [info ]: Started parsing
+15:48:15.976807 [info ]: Finished loading project [  0.06s]
+15:48:15.977582 [debug]: Finished parsing models\example\schema.yml [  0.00s]
+15:48:15.981874 [debug]: Finished parsing models\example\my_first_dbt_model.sql [  0.00s]
+15:48:15.991403 [debug]: Finished parsing models\example\my_second_dbt_model.sql [  0.01s]
+15:48:15.992758 [debug]: Finished parsing target\generic_tests\unique_my_first_dbt_model_id.sql [  0.00s]
+15:48:15.993889 [debug]: Finished parsing target\generic_tests\not_null_my_first_dbt_model_id.sql [  0.00s]
+15:48:15.995094 [debug]: Finished parsing target\generic_tests\unique_my_second_dbt_model_id.sql [  0.00s]
+15:48:15.997923 [debug]: Finished parsing target\generic_tests\not_null_my_second_dbt_model_id.sql [  0.00s]
+15:48:15.998465 [info ]: Finished parsing [  0.06s]
+15:48:15.999501 [info ]: Cached model count updated: 2 models (estimate)
+15:48:15.999530 [info ]: Cached model count updated: 2 models (accurate)
+15:48:15.999580 [info ]: Started scheduling
+15:48:15.999664 [info ]: Finished scheduling [  0.00s]
+15:48:15.999693 [info ]: Started scheduling
+15:48:15.999733 [info ]: Finished scheduling [  0.00s]
+15:48:16.000994 [info ]: Started deferring state
+15:48:16.001036 [info ]: Finished deferring state [  0.00s]
+15:48:16.210958 [info ]: Started building task graph
+15:48:16.211093 [info ]: Finished building task graph [  0.00s]
+15:48:16.211324 [info ]: Started rendering (2 nodes)
+15:48:16.211363 [info ]: Started model marts.my_first_dbt_model
+15:48:16.211388 [debug]: Started rendering model marts.my_first_dbt_model
+15:48:16.216539 [debug]: Compiled SQL for node model.dbt_nala.my_first_dbt_model at target\.lsp\compiled\models\example\my_first_dbt_model.sql
+15:48:16.216674 [info ]: Started analyzing (2 nodes)
+15:48:16.216685 [debug]: Finished rendering [  0.01s] model marts.my_first_dbt_model [success]
+15:48:16.216696 [debug]: Started analyzing model marts.my_first_dbt_model
+15:48:16.219644 [info ]:  Succeeded [  0.01s] model marts.my_first_dbt_model (table)
+15:48:16.219692 [debug]: Finished analyzing [  0.00s] model marts.my_first_dbt_model [success]
+15:48:16.219744 [info ]: Started model marts.my_second_dbt_model
+15:48:16.219765 [debug]: Started rendering model marts.my_second_dbt_model
+15:48:16.224470 [debug]: Compiled SQL for node model.dbt_nala.my_second_dbt_model at target\.lsp\compiled\models\example\my_second_dbt_model.sql
+15:48:16.224577 [debug]: Started analyzing model marts.my_second_dbt_model
+15:48:16.224585 [debug]: Finished rendering [  0.00s] model marts.my_second_dbt_model [success]
+15:48:16.224613 [info ]: Finished rendering [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:48:16.227416 [info ]:  Succeeded [  0.01s] model marts.my_second_dbt_model (view)
+15:48:16.227468 [debug]: Finished analyzing [  0.00s] model marts.my_second_dbt_model [success]
+15:48:16.227481 [info ]: Finished analyzing [  0.01s] (2 nodes, 0 skipped, 0 errors)
+15:48:16.235009 [info ]: Cached model count updated: 2 models (accurate)
+15:48:16.808834 [info ]: Loading profiles.yml
+15:48:16.851486 [info ]: Started loading project
+15:48:16.853550 [info ]: Loading profiles.yml
+15:48:16.871664 [info ]: Started parsing
+15:48:16.910320 [info ]: Finished loading project [  0.06s]
+15:48:16.912914 [info ]: Finished parsing [  0.04s]
+15:48:16.914866 [info ]: Cached model count updated: 2 models (estimate)
+15:48:16.914902 [info ]: Cached model count updated: 2 models (accurate)
+15:48:16.914962 [info ]: Started scheduling
+15:48:16.915026 [info ]: Finished scheduling [  0.00s]
+15:48:16.915046 [debug]: Incremental compilation - 0 nodes selected: {}
+15:48:16.915069 [warn ]: dbt1600: The selection criterion '' does not match any enabled nodes
+15:48:16.915084 [warn ]: dbt1601: Nothing to do. Try checking your model configs and model specification args
+15:48:16.916112 [info ]: Started deferring state
+15:48:16.916152 [info ]: Finished deferring state [  0.00s]
+15:48:17.160226 [info ]: Started building task graph
+15:48:17.160366 [info ]: Finished building task graph [  0.00s]
+15:48:17.169623 [info ]: Cached model count updated: 2 models (accurate)

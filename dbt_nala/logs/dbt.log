@@ -1,0 +1,814 @@
+[0m15:19:46.282842 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D9F38EE50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D9F3B5490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D9EEFD050>]}
+
+
+============================== 15:19:46.286045 | 4e8df501-bdd2-4644-92e6-4c499c6f2759 ==============================
+[0m15:19:46.286045 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:19:46.286045 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'debug': 'False', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'fail_fast': 'False', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'introspect': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m15:19:46.379937 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:19:46.381006 [info ] [MainThread]: python version: 3.11.9
+[0m15:19:46.382001 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:19:46.383199 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:19:47.836406 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:19:47.838516 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:19:47.838516 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:19:47.968693 [info ] [MainThread]: Configuration:
+[0m15:19:47.969618 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:19:47.972183 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:19:47.974191 [info ] [MainThread]: Required dependencies:
+[0m15:19:47.974191 [debug] [MainThread]: Executing "git --help"
+[0m15:19:48.145395 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:19:48.145395 [debug] [MainThread]: STDERR: "b''"
+[0m15:19:48.150275 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:19:48.150275 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:19:48.150275 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:19:48.150275 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbt_slalom", target "dev" invalid: 'schema' is a required property
+
+
+[0m15:19:48.150275 [debug] [MainThread]: Command `dbt debug` failed at 15:19:48.150275 after 2.42 seconds
+[0m15:19:48.150275 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D9F3DAA50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D9A5A71D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021D9C4FFA90>]}
+[0m15:19:48.150275 [debug] [MainThread]: Flushing usage events
+[0m15:19:49.436832 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:20:44.279180 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE85AFE410>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE85B24690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE85AFD550>]}
+
+
+============================== 15:20:44.289313 | 3d25aaca-a520-4a88-8bad-06b05be44de6 ==============================
+[0m15:20:44.289313 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:20:44.289313 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'fail_fast': 'False', 'debug': 'False', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'empty': 'None', 'quiet': 'False', 'no_print': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'target_path': 'None', 'introspect': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m15:20:44.341603 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:20:44.341603 [info ] [MainThread]: python version: 3.11.9
+[0m15:20:44.341603 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:20:44.347814 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:20:44.357139 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:20:44.357139 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:20:44.364527 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:20:44.495606 [info ] [MainThread]: Configuration:
+[0m15:20:44.497606 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:20:44.498608 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:20:44.499608 [info ] [MainThread]: Required dependencies:
+[0m15:20:44.501057 [debug] [MainThread]: Executing "git --help"
+[0m15:20:44.691624 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:20:44.691624 [debug] [MainThread]: STDERR: "b''"
+[0m15:20:44.695144 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:20:44.695144 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:20:44.695144 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:20:44.695144 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Could not find profile named 'dbt_slalom'
+
+
+[0m15:20:44.695144 [debug] [MainThread]: Command `dbt debug` failed at 15:20:44.695144 after 1.03 seconds
+[0m15:20:44.701467 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEFF906510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EEFF9070D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE8148F7D0>]}
+[0m15:20:44.701467 [debug] [MainThread]: Flushing usage events
+[0m15:20:45.846110 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:21:11.040576 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C2685D850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C2685D590>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C2685CD90>]}
+
+
+============================== 15:21:11.054719 | c4153a18-1a6e-4052-918d-ecbc4cd608e2 ==============================
+[0m15:21:11.054719 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:21:11.054719 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'write_json': 'True', 'log_cache_events': 'False', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'debug': 'False', 'fail_fast': 'False', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'version_check': 'True', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'static_parser': 'True', 'invocation_command': 'dbt debug', 'introspect': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'send_anonymous_usage_stats': 'True'}
+[0m15:21:11.092896 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:21:11.092896 [info ] [MainThread]: python version: 3.11.9
+[0m15:21:11.092896 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:21:11.092896 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:21:11.680383 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:21:11.681523 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:21:11.682887 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:21:11.808831 [info ] [MainThread]: Configuration:
+[0m15:21:11.808831 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m15:21:11.808831 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:21:11.808831 [info ] [MainThread]: Required dependencies:
+[0m15:21:11.808831 [debug] [MainThread]: Executing "git --help"
+[0m15:21:12.053316 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:21:12.053316 [debug] [MainThread]: STDERR: "b''"
+[0m15:21:12.053316 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:21:12.053316 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:21:12.053316 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:21:12.053316 [info ] [MainThread]: Profile loading failed for the following reason:
+Runtime Error
+  Credentials in profile "dbt_nala", target "dev" invalid: 'schema' is a required property
+
+
+[0m15:21:12.053316 [debug] [MainThread]: Command `dbt debug` failed at 15:21:12.053316 after 1.52 seconds
+[0m15:21:12.062719 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C21B83310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C21B83290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026C2677C5D0>]}
+[0m15:21:12.062719 [debug] [MainThread]: Flushing usage events
+[0m15:21:13.310996 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:22:13.612948 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000234702BAD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002347372CD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000234738061D0>]}
+
+
+============================== 15:22:13.622693 | 779b0bd4-e938-49eb-8ba1-979fea85ed16 ==============================
+[0m15:22:13.622693 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:22:13.622693 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'version_check': 'True', 'debug': 'False', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'static_parser': 'True', 'introspect': 'True', 'log_format': 'default', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m15:22:13.656564 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:22:13.658348 [info ] [MainThread]: python version: 3.11.9
+[0m15:22:13.658348 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:22:13.658348 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:22:14.256691 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:22:14.256691 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:22:14.256691 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:22:14.256691 [info ] [MainThread]: adapter type: snowflake
+[0m15:22:14.256691 [info ] [MainThread]: adapter version: 1.9.2
+[0m15:22:14.362478 [info ] [MainThread]: Configuration:
+[0m15:22:14.363475 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:22:14.364454 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:22:14.365402 [info ] [MainThread]: Required dependencies:
+[0m15:22:14.366272 [debug] [MainThread]: Executing "git --help"
+[0m15:22:14.520452 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:22:14.521452 [debug] [MainThread]: STDERR: "b''"
+[0m15:22:14.522452 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:22:14.523453 [info ] [MainThread]: Connection:
+[0m15:22:14.523453 [info ] [MainThread]:   account: BTOJIKL-WQB51192
+[0m15:22:14.523453 [info ] [MainThread]:   user: abhishekrud
+[0m15:22:14.523453 [info ] [MainThread]:   database: analytics_dev
+[0m15:22:14.523453 [info ] [MainThread]:   warehouse: dp_dev_wh
+[0m15:22:14.523453 [info ] [MainThread]:   role: DP_DBT_DEV
+[0m15:22:14.531385 [info ] [MainThread]:   schema: 
+[0m15:22:14.532393 [info ] [MainThread]:   authenticator: externalbrowser
+[0m15:22:14.532887 [info ] [MainThread]:   oauth_client_id: None
+[0m15:22:14.533896 [info ] [MainThread]:   query_tag: dev
+[0m15:22:14.534896 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:22:14.535915 [info ] [MainThread]:   host: None
+[0m15:22:14.536750 [info ] [MainThread]:   port: None
+[0m15:22:14.538762 [info ] [MainThread]:   proxy_host: None
+[0m15:22:14.540993 [info ] [MainThread]:   proxy_port: None
+[0m15:22:14.541991 [info ] [MainThread]:   protocol: None
+[0m15:22:14.542996 [info ] [MainThread]:   connect_retries: 10
+[0m15:22:14.543992 [info ] [MainThread]:   connect_timeout: 30
+[0m15:22:14.544992 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:22:14.545993 [info ] [MainThread]:   retry_all: True
+[0m15:22:14.547041 [info ] [MainThread]:   insecure_mode: False
+[0m15:22:14.547990 [info ] [MainThread]:   reuse_connections: True
+[0m15:22:14.549999 [info ] [MainThread]: Registered adapter: snowflake=1.9.2
+[0m15:22:15.257512 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:22:15.721620 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:22:15.726569 [debug] [MainThread]: On debug: select 1 as id
+[0m15:22:15.726569 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:22:20.422294 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+10 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:22:53.303474 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+9 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:23:26.181426 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+8 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:23:59.009435 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+7 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:24:31.850118 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+6 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:25:04.719864 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+5 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:25:37.653421 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+4 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:26:10.521407 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+3 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:26:43.376994 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+2 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:27:16.340090 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+1 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:27:49.229495 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m15:27:49.229495 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m15:27:49.229495 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m15:27:49.229495 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:27:49.244477 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:27:49.251101 [debug] [MainThread]: Command `dbt debug` failed at 15:27:49.250095 after 336.11 seconds
+[0m15:27:49.253098 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:27:49.255012 [debug] [MainThread]: On debug: No close available on handle
+[0m15:27:49.256098 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002346EA13310>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023473805810>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023473807F10>]}
+[0m15:27:49.259358 [debug] [MainThread]: Flushing usage events
+[0m15:27:50.410824 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:30:45.714399 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9DAE8DC50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9DAE8CC10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9DAE8D650>]}
+
+
+============================== 15:30:45.719187 | be9fcd1e-5754-4a5f-a901-1a6b79e3708f ==============================
+[0m15:30:45.719187 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:30:45.719187 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'fail_fast': 'False', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m15:30:45.746026 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:30:45.746026 [info ] [MainThread]: python version: 3.11.9
+[0m15:30:45.746026 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:30:45.746026 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:30:46.406809 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:30:46.406809 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:30:46.406809 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:30:46.406809 [info ] [MainThread]: adapter type: snowflake
+[0m15:30:46.406809 [info ] [MainThread]: adapter version: 1.9.2
+[0m15:30:46.537428 [info ] [MainThread]: Configuration:
+[0m15:30:46.539437 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:30:46.540341 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:30:46.542341 [info ] [MainThread]: Required dependencies:
+[0m15:30:46.542341 [debug] [MainThread]: Executing "git --help"
+[0m15:30:46.775744 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:30:46.775744 [debug] [MainThread]: STDERR: "b''"
+[0m15:30:46.775744 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:30:46.775744 [info ] [MainThread]: Connection:
+[0m15:30:46.775744 [info ] [MainThread]:   account: BTOJIKL-WQB51192
+[0m15:30:46.790963 [info ] [MainThread]:   user: abhishekrud
+[0m15:30:46.794613 [info ] [MainThread]:   database: analytics_dev
+[0m15:30:46.797412 [info ] [MainThread]:   warehouse: dp_dev_wh
+[0m15:30:46.799925 [info ] [MainThread]:   role: DP_DBT_DEV
+[0m15:30:46.801945 [info ] [MainThread]:   schema: marts
+[0m15:30:46.803892 [info ] [MainThread]:   authenticator: externalbrowser
+[0m15:30:46.806445 [info ] [MainThread]:   oauth_client_id: None
+[0m15:30:46.808465 [info ] [MainThread]:   query_tag: dev
+[0m15:30:46.811465 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:30:46.813933 [info ] [MainThread]:   host: None
+[0m15:30:46.815136 [info ] [MainThread]:   port: None
+[0m15:30:46.815136 [info ] [MainThread]:   proxy_host: None
+[0m15:30:46.821375 [info ] [MainThread]:   proxy_port: None
+[0m15:30:46.822389 [info ] [MainThread]:   protocol: None
+[0m15:30:46.822389 [info ] [MainThread]:   connect_retries: 10
+[0m15:30:46.827859 [info ] [MainThread]:   connect_timeout: 30
+[0m15:30:46.830073 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:30:46.830583 [info ] [MainThread]:   retry_all: True
+[0m15:30:46.832596 [info ] [MainThread]:   insecure_mode: False
+[0m15:30:46.832596 [info ] [MainThread]:   reuse_connections: True
+[0m15:30:46.832596 [info ] [MainThread]: Registered adapter: snowflake=1.9.2
+[0m15:30:47.607291 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:30:47.866236 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:30:47.866236 [debug] [MainThread]: On debug: select 1 as id
+[0m15:30:47.866236 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:30:51.442333 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+10 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:31:24.274538 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+9 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:31:57.142926 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+8 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:32:30.074445 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+7 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:33:02.952442 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+6 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:33:35.738504 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+5 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:34:08.584925 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+4 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:34:41.417159 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+3 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:35:14.223730 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+2 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:35:47.065601 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+1 attempts remaining. Retrying in 30 seconds.
+Error:
+390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+[0m15:36:19.864283 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m15:36:19.864283 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m15:36:19.864283 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m15:36:19.878052 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:36:19.878052 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  390190 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443, There was an error related to the SAML Identity Provider account parameter. Contact Snowflake support.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:36:19.887281 [debug] [MainThread]: Command `dbt debug` failed at 15:36:19.885983 after 334.66 seconds
+[0m15:36:19.889268 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:36:19.891266 [debug] [MainThread]: On debug: No close available on handle
+[0m15:36:19.894269 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9DA1ECFD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D60C3290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D60C3310>]}
+[0m15:36:19.896263 [debug] [MainThread]: Flushing usage events
+[0m15:36:21.117350 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:40:17.938144 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE5611D8D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE537E7190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE56117110>]}
+
+
+============================== 15:40:17.946655 | 58a4945f-a8a0-448c-88bc-59094c99ffb0 ==============================
+[0m15:40:17.946655 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:40:17.946655 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'warn_error': 'None', 'version_check': 'True', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'fail_fast': 'False', 'debug': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'log_format': 'default', 'invocation_command': 'dbt debug', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'target_path': 'None', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True'}
+[0m15:40:18.006007 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:40:18.007006 [info ] [MainThread]: python version: 3.11.9
+[0m15:40:18.008007 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:40:18.009006 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:40:19.024688 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:40:19.029482 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:40:19.029482 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:40:19.029482 [info ] [MainThread]: adapter type: snowflake
+[0m15:40:19.029482 [info ] [MainThread]: adapter version: 1.9.2
+[0m15:40:19.130805 [info ] [MainThread]: Configuration:
+[0m15:40:19.130805 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:40:19.130805 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:40:19.130805 [info ] [MainThread]: Required dependencies:
+[0m15:40:19.130805 [debug] [MainThread]: Executing "git --help"
+[0m15:40:19.321527 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:40:19.321527 [debug] [MainThread]: STDERR: "b''"
+[0m15:40:19.321527 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:40:19.327159 [info ] [MainThread]: Connection:
+[0m15:40:19.327159 [info ] [MainThread]:   account: BTOJIKL-WQB51192
+[0m15:40:19.327159 [info ] [MainThread]:   user: abhishekrud
+[0m15:40:19.327159 [info ] [MainThread]:   database: analytics_dev
+[0m15:40:19.336387 [info ] [MainThread]:   warehouse: dp_dev_wh
+[0m15:40:19.337732 [info ] [MainThread]:   role: DP_DBT_DEV
+[0m15:40:19.339747 [info ] [MainThread]:   schema: marts
+[0m15:40:19.340747 [info ] [MainThread]:   authenticator: username_password_mfa
+[0m15:40:19.344365 [info ] [MainThread]:   oauth_client_id: None
+[0m15:40:19.346363 [info ] [MainThread]:   query_tag: dev
+[0m15:40:19.349024 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:40:19.351021 [info ] [MainThread]:   host: None
+[0m15:40:19.353929 [info ] [MainThread]:   port: None
+[0m15:40:19.353929 [info ] [MainThread]:   proxy_host: None
+[0m15:40:19.360283 [info ] [MainThread]:   proxy_port: None
+[0m15:40:19.362871 [info ] [MainThread]:   protocol: None
+[0m15:40:19.363779 [info ] [MainThread]:   connect_retries: 10
+[0m15:40:19.363779 [info ] [MainThread]:   connect_timeout: 30
+[0m15:40:19.363779 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:40:19.363779 [info ] [MainThread]:   retry_all: True
+[0m15:40:19.363779 [info ] [MainThread]:   insecure_mode: False
+[0m15:40:19.363779 [info ] [MainThread]:   reuse_connections: True
+[0m15:40:19.378646 [info ] [MainThread]: Registered adapter: snowflake=1.9.2
+[0m15:40:20.162648 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:40:20.385379 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:40:20.393129 [debug] [MainThread]: On debug: select 1 as id
+[0m15:40:20.393129 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:40:20.401254 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+10 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:40:50.411063 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+9 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:41:20.424157 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+8 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:41:50.430186 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+7 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:42:20.452215 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+6 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:42:50.454531 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+5 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:43:20.474163 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+4 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:43:50.488530 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+3 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:44:20.490626 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+2 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:44:50.503407 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+1 attempts remaining. Retrying in 30 seconds.
+Error:
+251006: Password is empty
+[0m15:45:20.517887 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m15:45:20.517887 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m15:45:20.517887 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m15:45:20.533948 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:45:20.539301 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  251006: Password is empty
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:45:20.544435 [debug] [MainThread]: Command `dbt debug` failed at 15:45:20.544435 after 303.14 seconds
+[0m15:45:20.550085 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:45:20.550085 [debug] [MainThread]: On debug: No close available on handle
+[0m15:45:20.550085 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE553DB790>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE52BDB290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EE57F76790>]}
+[0m15:45:20.550085 [debug] [MainThread]: Flushing usage events
+[0m15:45:22.376190 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:46:10.401577 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002794713E350>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002794705CED0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027946F6EAD0>]}
+
+
+============================== 15:46:10.412213 | c94f2711-14dd-42cc-823c-293dc2306475 ==============================
+[0m15:46:10.412213 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:46:10.412213 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'version_check': 'True', 'debug': 'False', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'warn_error': 'None', 'fail_fast': 'False', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'log_format': 'default', 'static_parser': 'True', 'target_path': 'None', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True'}
+[0m15:46:10.458655 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:46:10.487617 [info ] [MainThread]: python version: 3.11.9
+[0m15:46:10.497472 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:46:10.509755 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:46:11.127974 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:46:11.127974 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:46:11.143906 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:46:11.143906 [info ] [MainThread]: adapter type: snowflake
+[0m15:46:11.143906 [info ] [MainThread]: adapter version: 1.9.2
+[0m15:46:11.283805 [info ] [MainThread]: Configuration:
+[0m15:46:11.283805 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:46:11.294279 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:46:11.294279 [info ] [MainThread]: Required dependencies:
+[0m15:46:11.294279 [debug] [MainThread]: Executing "git --help"
+[0m15:46:11.451995 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:46:11.451995 [debug] [MainThread]: STDERR: "b''"
+[0m15:46:11.455831 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:46:11.455831 [info ] [MainThread]: Connection:
+[0m15:46:11.455831 [info ] [MainThread]:   account: BTOJIKL-WQB51192
+[0m15:46:11.455831 [info ] [MainThread]:   user: abhishekrud
+[0m15:46:11.455831 [info ] [MainThread]:   database: analytics_dev
+[0m15:46:11.455831 [info ] [MainThread]:   warehouse: dp_dev_wh
+[0m15:46:11.455831 [info ] [MainThread]:   role: DP_DBT_DEV
+[0m15:46:11.455831 [info ] [MainThread]:   schema: marts
+[0m15:46:11.462820 [info ] [MainThread]:   authenticator: username_password_mfa
+[0m15:46:11.463827 [info ] [MainThread]:   oauth_client_id: None
+[0m15:46:11.464827 [info ] [MainThread]:   query_tag: dev
+[0m15:46:11.465158 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:46:11.466167 [info ] [MainThread]:   host: None
+[0m15:46:11.467164 [info ] [MainThread]:   port: None
+[0m15:46:11.467861 [info ] [MainThread]:   proxy_host: None
+[0m15:46:11.469869 [info ] [MainThread]:   proxy_port: None
+[0m15:46:11.469869 [info ] [MainThread]:   protocol: None
+[0m15:46:11.471878 [info ] [MainThread]:   connect_retries: 10
+[0m15:46:11.471878 [info ] [MainThread]:   connect_timeout: 30
+[0m15:46:11.473888 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:46:11.473888 [info ] [MainThread]:   retry_all: True
+[0m15:46:11.475895 [info ] [MainThread]:   insecure_mode: False
+[0m15:46:11.477905 [info ] [MainThread]:   reuse_connections: True
+[0m15:46:11.477905 [info ] [MainThread]: Registered adapter: snowflake=1.9.2
+[0m15:46:12.190823 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:46:12.366362 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:46:12.366362 [debug] [MainThread]: On debug: select 1 as id
+[0m15:46:12.366362 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:46:16.481495 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+10 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:46:49.622157 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+9 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:47:22.794012 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+8 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:47:55.966878 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+7 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:48:03.098677 [error] [MainThread]: Encountered an error:
+
+[0m15:48:03.130975 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 237, in retry_connection
+    connection.handle = connect()
+                        ^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 380, in connect
+    handle = snowflake.connector.connect(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\__init__.py", line 66, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 588, in __init__
+    self.connect(**kwargs)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 972, in connect
+    self.__open_connection()
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1371, in __open_connection
+    self.authenticate_with_retry(self.auth_class)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1704, in authenticate_with_retry
+    self._authenticate(auth_instance)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1736, in _authenticate
+    auth.authenticate(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\auth\_auth.py", line 401, in authenticate
+    Error.errorhandler_wrapper(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 286, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 344, in hand_to_other_handler
+    connection.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 217, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.DatabaseError: 250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 237, in retry_connection
+    connection.handle = connect()
+                        ^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 380, in connect
+    handle = snowflake.connector.connect(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\__init__.py", line 66, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 588, in __init__
+    self.connect(**kwargs)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 972, in connect
+    self.__open_connection()
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1371, in __open_connection
+    self.authenticate_with_retry(self.auth_class)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1704, in authenticate_with_retry
+    self._authenticate(auth_instance)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1736, in _authenticate
+    auth.authenticate(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\auth\_auth.py", line 401, in authenticate
+    Error.errorhandler_wrapper(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 286, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 344, in hand_to_other_handler
+    connection.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 217, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.DatabaseError: 250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 237, in retry_connection
+    connection.handle = connect()
+                        ^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 380, in connect
+    handle = snowflake.connector.connect(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\__init__.py", line 66, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 588, in __init__
+    self.connect(**kwargs)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 972, in connect
+    self.__open_connection()
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1371, in __open_connection
+    self.authenticate_with_retry(self.auth_class)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1704, in authenticate_with_retry
+    self._authenticate(auth_instance)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1736, in _authenticate
+    auth.authenticate(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\auth\_auth.py", line 401, in authenticate
+    Error.errorhandler_wrapper(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 286, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 344, in hand_to_other_handler
+    connection.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 217, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.DatabaseError: 250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 237, in retry_connection
+    connection.handle = connect()
+                        ^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 380, in connect
+    handle = snowflake.connector.connect(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\__init__.py", line 66, in Connect
+    return SnowflakeConnection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 588, in __init__
+    self.connect(**kwargs)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 972, in connect
+    self.__open_connection()
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1371, in __open_connection
+    self.authenticate_with_retry(self.auth_class)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1704, in authenticate_with_retry
+    self._authenticate(auth_instance)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\connection.py", line 1736, in _authenticate
+    auth.authenticate(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\auth\_auth.py", line 401, in authenticate
+    Error.errorhandler_wrapper(
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 286, in errorhandler_wrapper
+    handed_over = Error.hand_to_other_handler(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 344, in hand_to_other_handler
+    connection.errorhandler(connection, cursor, error_class, error_value)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\snowflake\connector\errors.py", line 217, in default_errorhandler
+    raise error_class(
+snowflake.connector.errors.DatabaseError: 250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\cli\requires.py", line 153, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\cli\requires.py", line 103, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\cli\main.py", line 414, in debug
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\task\debug.py", line 144, in run
+    connection_status = self.test_connection()
+                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\task\debug.py", line 465, in test_connection
+    connection_result = self.attempt_connection(self.profile)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\task\debug.py", line 443, in attempt_connection
+    adapter.debug_query()
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\impl.py", line 436, in debug_query
+    self.execute("select 1 as id")
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt_common\record.py", line 507, in record_replay_wrapper
+    return func_to_record(*call_args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\impl.py", line 449, in execute
+    return self.connections.execute(sql=sql, auto_begin=auto_begin, fetch=fetch, limit=limit)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 514, in execute
+    _, cursor = self.add_query(sql, auto_begin)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 551, in add_query
+    connection, cursor = self._add_standard_queries(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 607, in _add_standard_queries
+    connection, cursor = self.add_standard_query(query, **kwargs)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 525, in add_standard_query
+    return super().add_query(self._add_query_comment(sql), **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\sql\connections.py", line 147, in add_query
+    cursor = connection.handle.cursor()
+             ^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\contracts\connection.py", line 96, in handle
+    self._handle.resolve(self)
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\contracts\connection.py", line 120, in resolve
+    return self.opener(connection)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\snowflake\connections.py", line 420, in open
+    return cls.retry_connection(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 254, in retry_connection
+    return cls.retry_connection(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 254, in retry_connection
+    return cls.retry_connection(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 254, in retry_connection
+    return cls.retry_connection(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Project\Carnival\mycarnival\Lib\site-packages\dbt\adapters\base\connections.py", line 253, in retry_connection
+    sleep(timeout)
+KeyboardInterrupt
+
+[0m15:48:03.142427 [debug] [MainThread]: Command `dbt debug` failed at 15:48:03.142427 after 113.19 seconds
+[0m15:48:03.142427 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m15:48:03.142427 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027946F6EDD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000279471368D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027947135C90>]}
+[0m15:48:03.142427 [debug] [MainThread]: Flushing usage events
+[0m15:48:23.114746 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9E67BE210>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9E67E89D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9E67BD250>]}
+
+
+============================== 15:48:23.114746 | 0cf5eb3f-1875-4051-8d2a-aed6104a0ee6 ==============================
+[0m15:48:23.114746 [info ] [MainThread]: Running with dbt=1.9.4
+[0m15:48:23.114746 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'indirect_selection': 'eager', 'log_cache_events': 'False', 'write_json': 'True', 'partial_parse': 'True', 'cache_selected_only': 'False', 'profiles_dir': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala', 'fail_fast': 'False', 'version_check': 'True', 'log_path': 'C:\\Project\\Carnival\\dbt-slalom\\dbt_nala\\logs', 'debug': 'False', 'warn_error': 'None', 'use_colors': 'True', 'use_experimental_parser': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'None', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'introspect': 'True', 'invocation_command': 'dbt debug', 'static_parser': 'True', 'target_path': 'None', 'log_format': 'default', 'send_anonymous_usage_stats': 'True'}
+[0m15:48:23.142407 [info ] [MainThread]: dbt version: 1.9.4
+[0m15:48:23.142407 [info ] [MainThread]: python version: 3.11.9
+[0m15:48:23.142407 [info ] [MainThread]: python path: C:\Project\Carnival\mycarnival\Scripts\python.exe
+[0m15:48:23.142407 [info ] [MainThread]: os info: Windows-10-10.0.26100-SP0
+[0m15:48:23.733651 [info ] [MainThread]: Using profiles dir at C:\Project\Carnival\dbt-slalom\dbt_nala
+[0m15:48:23.733651 [info ] [MainThread]: Using profiles.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\profiles.yml
+[0m15:48:23.733651 [info ] [MainThread]: Using dbt_project.yml file at C:\Project\Carnival\dbt-slalom\dbt_nala\dbt_project.yml
+[0m15:48:23.733651 [info ] [MainThread]: adapter type: snowflake
+[0m15:48:23.733651 [info ] [MainThread]: adapter version: 1.9.2
+[0m15:48:23.840157 [info ] [MainThread]: Configuration:
+[0m15:48:23.840157 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m15:48:23.840157 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:48:23.840157 [info ] [MainThread]: Required dependencies:
+[0m15:48:23.840157 [debug] [MainThread]: Executing "git --help"
+[0m15:48:24.042736 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--config-env=<name>=<envvar>] <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:48:24.042736 [debug] [MainThread]: STDERR: "b''"
+[0m15:48:24.042736 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:48:24.042736 [info ] [MainThread]: Connection:
+[0m15:48:24.052437 [info ] [MainThread]:   account: BTOJIKL-WQB51192
+[0m15:48:24.052437 [info ] [MainThread]:   user: abhishekrud
+[0m15:48:24.052437 [info ] [MainThread]:   database: analytics_dev
+[0m15:48:24.052437 [info ] [MainThread]:   warehouse: dp_dev_wh
+[0m15:48:24.052437 [info ] [MainThread]:   role: DP_DBT_DEV
+[0m15:48:24.063933 [info ] [MainThread]:   schema: marts
+[0m15:48:24.063933 [info ] [MainThread]:   authenticator: username_password_mfa
+[0m15:48:24.063933 [info ] [MainThread]:   oauth_client_id: None
+[0m15:48:24.068324 [info ] [MainThread]:   query_tag: dev
+[0m15:48:24.068324 [info ] [MainThread]:   client_session_keep_alive: False
+[0m15:48:24.071548 [info ] [MainThread]:   host: None
+[0m15:48:24.072734 [info ] [MainThread]:   port: None
+[0m15:48:24.077538 [info ] [MainThread]:   proxy_host: None
+[0m15:48:24.080602 [info ] [MainThread]:   proxy_port: None
+[0m15:48:24.082613 [info ] [MainThread]:   protocol: None
+[0m15:48:24.084613 [info ] [MainThread]:   connect_retries: 10
+[0m15:48:24.085610 [info ] [MainThread]:   connect_timeout: 30
+[0m15:48:24.087606 [info ] [MainThread]:   retry_on_database_errors: False
+[0m15:48:24.089603 [info ] [MainThread]:   retry_all: True
+[0m15:48:24.092705 [info ] [MainThread]:   insecure_mode: False
+[0m15:48:24.094704 [info ] [MainThread]:   reuse_connections: True
+[0m15:48:24.095347 [info ] [MainThread]: Registered adapter: snowflake=1.9.2
+[0m15:48:24.824389 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m15:48:25.022789 [debug] [MainThread]: Using snowflake connection "debug"
+[0m15:48:25.022789 [debug] [MainThread]: On debug: select 1 as id
+[0m15:48:25.022789 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m15:48:29.304269 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+10 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:49:02.691108 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+9 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:49:35.839193 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+8 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:50:08.993234 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+7 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:50:42.178542 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+6 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:51:15.448482 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+5 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:51:48.734373 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+4 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:52:21.841233 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+3 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:52:55.004145 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+2 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:53:28.319073 [debug] [MainThread]: Snowflake adapter: Got a retryable error when attempting to open a snowflake connection.
+1 attempts remaining. Retrying in 30 seconds.
+Error:
+250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+[0m15:54:02.458501 [debug] [MainThread]: Snowflake adapter: Error running SQL: select 1 as id
+[0m15:54:02.460289 [debug] [MainThread]: Snowflake adapter: Rolling back transaction.
+[0m15:54:02.460289 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m15:54:02.460289 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:54:02.460289 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  250001 (08001): Failed to connect to DB: BTOJIKL-WQB51192.snowflakecomputing.com:443. Failed to authenticate: MFA with TOTP is required. To authenticate, provide both your password and a current TOTP passcode.
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:54:02.475417 [debug] [MainThread]: Command `dbt debug` failed at 15:54:02.474383 after 339.81 seconds
+[0m15:54:02.477493 [debug] [MainThread]: Connection 'debug' was left open.
+[0m15:54:02.479496 [debug] [MainThread]: On debug: No close available on handle
+[0m15:54:02.481503 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9E67FE1D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9E96E7850>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C9E67B7E50>]}
+[0m15:54:02.483491 [debug] [MainThread]: Flushing usage events
+[0m15:54:04.059881 [debug] [MainThread]: An error was encountered while trying to flush usage events
